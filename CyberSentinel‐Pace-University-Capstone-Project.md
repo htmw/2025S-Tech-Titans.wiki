@@ -1,4 +1,8 @@
 # CyberSentinel
+![logo final](https://github.com/user-attachments/assets/ce534ed2-7cfc-44be-bc0c-4fbeb7dbbacf)
+
+
+
 ## Team Email: techtitans1178@gmail.com
 
 ##  **Project Description:**  AI-Powered Phishing and Fraud Detection System
@@ -10,14 +14,14 @@ In an era where cyber threats—such as phishing, identity theft, and account hi
 
 By seamlessly integrating automation, real-time analytics, and an intuitive user-centric design, CyberSentinel redefines cybersecurity as a robust, intelligent, and autonomous assistant—providing unparalleled digital protection in an increasingly complex and volatile cyber landscape.
 
-![hh](https://ibb.co/rSCmCgt)
-![snehitha](https://ibb.co/hRQ0Fysw)![dhanush](c0055c54-cea1-4403-b124-9fedcea0f5f3.jpg)
+![row1](https://github.com/user-attachments/assets/5370cfb1-fda5-4dd5-b928-64ed2b8437a6)
 
-Team Division:
-1. AI/ML Engineer - Builds phishing detection and fraud analysis models  
-2. Frontend Developer (Web) - Develops an interactive dashboard for monitoring threats  
-3. Frontend Developer (Mobile) - Builds a mobile version for instant alerts  
-4. Backend Developer - Develops fraud detection APIs and integrates AI models  
-5. Database Engineer - Designs the database schema for scam and phishing detection logs  
-6. DevOps Engineer - Handles AWS deployment, security configurations, and containerized microservices  
-7. Cybersecurity Analyst - Ensures security compliance and integrates ethical hacking techniques
+![row2](https://github.com/user-attachments/assets/9b733ae3-3466-4bd8-a931-aa136d23de26)
+
+
+
+
+
+# Technologies 
+ 
+## Front-End Technologies 
