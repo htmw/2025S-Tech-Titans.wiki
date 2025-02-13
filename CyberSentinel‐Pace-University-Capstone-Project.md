@@ -14,9 +14,11 @@ In an era where cyber threats—such as phishing, identity theft, and account hi
 
 By seamlessly integrating automation, real-time analytics, and an intuitive user-centric design, CyberSentinel redefines cybersecurity as a robust, intelligent, and autonomous assistant—providing unparalleled digital protection in an increasingly complex and volatile cyber landscape.
 
-![row1](https://github.com/user-attachments/assets/5370cfb1-fda5-4dd5-b928-64ed2b8437a6)
+![row1final](https://github.com/user-attachments/assets/79a0f91a-22c7-404b-8420-822cc50c129d)
 
-![row2](https://github.com/user-attachments/assets/9b733ae3-3466-4bd8-a931-aa136d23de26)
+
+![row2 final](https://github.com/user-attachments/assets/389f53e3-ff99-4880-8a3d-8249aa652d90)
+
 
 
 
@@ -25,3 +27,8 @@ By seamlessly integrating automation, real-time analytics, and an intuitive user
 # Technologies 
  
 ## Front-End Technologies 
+
+![FRONTEND TECH](https://github.com/user-attachments/assets/52daa9c4-d83f-4b3e-850e-645a48c2a1cf)
+
+## Back-End Technologies
+![Backendtech](https://github.com/user-attachments/assets/6f913907-b418-437d-9237-d12c15f1f65f)
