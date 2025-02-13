@@ -24,6 +24,8 @@ By seamlessly integrating automation, real-time analytics, and an intuitive user
 
 
 
+
+
 # Technologies 
  
 ## Front-End Technologies 
@@ -32,3 +34,7 @@ By seamlessly integrating automation, real-time analytics, and an intuitive user
 
 ## Back-End Technologies
 ![Backendtech](https://github.com/user-attachments/assets/6f913907-b418-437d-9237-d12c15f1f65f)
+
+## Database Technologies
+![Database Tech](https://github.com/user-attachments/assets/a9f2aa26-4847-448c-b493-1048976748ab)
+
