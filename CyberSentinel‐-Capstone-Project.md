@@ -45,13 +45,19 @@ By seamlessly integrating automation, real-time analytics, and an intuitive user
 ## Sprint Presentations
 ### Sprint 0
 0.1 
-[cybersentinel pdf.pdf](https://github.com/user-attachments/files/18791238/cybersentinel.pdf.pdf)
+[cybersentinel  [cybersentinel (3).pptx](https://github.com/user-attachments/files/18793587/cybersentinel.3.pptx)
+
 
 
 0.2
-[cybersentinel ppt.pptx](https://github.com/user-attachments/files/18791244/cybersentinel.ppt.pptx)
+[cybersentinel [cybersentinel.pdf](https://github.com/user-attachments/files/18793590/cybersentinel.pdf)
+
+0.3
+
+
 
 
 ## Team Agreement    [TEAM__AGREEMENT.docx](https://github.com/user-attachments/files/18792375/TEAM__AGREEMENT.docx)
+
 
 
