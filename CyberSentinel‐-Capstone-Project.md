@@ -53,7 +53,7 @@ By seamlessly integrating automation, real-time analytics, and an intuitive user
 [cybersentinel [cybersentinel.pdf](https://github.com/user-attachments/files/18793590/cybersentinel.pdf)
 
 
-0.3
+0.3[youtube link-Cybersentinel](https://www.youtube.com/watch?v=0idCWvPXjcs)||
 
 
 
