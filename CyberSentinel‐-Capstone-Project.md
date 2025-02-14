@@ -52,5 +52,6 @@ By seamlessly integrating automation, real-time analytics, and an intuitive user
 [cybersentinel ppt.pptx](https://github.com/user-attachments/files/18791244/cybersentinel.ppt.pptx)
 
 
-## Team Agreement  [TEAM AGREEMENT.docx](https://github.com/user-attachments/files/18792339/TEAM.AGREEMENT.docx)
+## Team Agreement    [TEAM__AGREEMENT.docx](https://github.com/user-attachments/files/18792375/TEAM__AGREEMENT.docx)
+
 
