@@ -66,7 +66,7 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
   <tr>
     <td>Backend: Flask</td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" 
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmD38KsMgEwahtWc_Nfs5ZVktP9dBc36MUZA&s" 
            title="Flask" alt="Flask" width="120" height="120"/>
     </td>
   </tr>
