@@ -1,6 +1,6 @@
 
-# Project Name - Pace University Capstone Project
-# CyberSentinel
+# CyberSentinel - Pace University Capstone Project
+
 ![logo final](https://github.com/user-attachments/assets/ce534ed2-7cfc-44be-bc0c-4fbeb7dbbacf)
 ***
 
