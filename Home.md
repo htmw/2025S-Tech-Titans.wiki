@@ -80,21 +80,21 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
   <tr>
     <td>Hosting: AWS</td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" 
+      <img src="https://i.pinimg.com/736x/4a/41/7d/4a417d1f8cab870d4e93498ae1ae2d21.jpg" 
            title="AWS" alt="AWS" width="120" height="120"/>
     </td>
   </tr>
   <tr>
     <td>Machine Learning: PyTorch</td>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original-wordmark.svg" 
+      <img src="https://i.ytimg.com/vi/R4k8rTcrqXg/sddefault.jpg" 
            title="PyTorch" alt="PyTorch" width="120" height="120"/>
     </td>
   </tr>
   <tr>
     <td>Machine Learning: OpenCV</td>
     <td align="center">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" 
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTu1OmEFc5Dx8-_lQv555XmUisLUI1S0DK-w&s" 
            title="OpenCV" alt="OpenCV" width="120" height="120"/>
     </td>
   </tr>
