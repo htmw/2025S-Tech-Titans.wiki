@@ -130,7 +130,7 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Completed Tasks]() | [Sprint 2 Burndown Chart] ()
+1. [Sprint 1 Completed Tasks]() | [Sprint 2 Burndown Chart]()
 
 ### Team Working Agreement
 
