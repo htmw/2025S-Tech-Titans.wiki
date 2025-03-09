@@ -8,7 +8,7 @@
 
 CyberSentinel is an AI-driven cybersecurity solution designed to detect and prevent phishing attacks, fraudulent transactions, and identity theft. The platform offers real-time risk assessment, email security, and intelligent web link verification using machine learning, behavioral analytics, and cloud-based threat intelligence. Unlike traditional security systems that struggle to detect sophisticated cyber threats, CyberSentinel continuously adapts to emerging risks, providing a proactive and user-friendly defense mechanism.
 
-[Project Description as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/Reports/Project%20Description%20Tech%20Titans.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/Reports/Project%20Description%20Tech%20Titans.docx">Download Project Description  as Word Document</a>
+[Project Description as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/Reports/Project%20Description%20Tech%20Titans.docx.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/Reports/Project%20Description%20Tech%20Titans.docx">Download Project Description  as Word Document</a>
 ***
 
 ## Team Members
