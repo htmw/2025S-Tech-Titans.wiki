@@ -13,36 +13,36 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
 
 ## Team Members
 
-<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+<table style="width:100%" border="0" cellspacing="0" cellpadding="10">
   <tr>
     <td align="center" valign="center">
-      <img src="Link to Vaishnavi’s photo on GitHub" width="250"><br />
+      <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Vaishnavi.jpeg" width="250"><br />
       Vaishnavi Dasari (<a href="mailto:vd73531n@pace.edu">vd73531n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="Link to Snehitha’s photo on GitHub" width="250"><br />
+      <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Snehitha.jpeg" width="250"><br />
       Snehitha Bodiga (<a href="mailto:sb65320n@pace.edu">sb65320n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="Link to Shoib’s photo on GitHub" width="250"><br />
+      <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Shoaib.jpeg" width="250"><br />
       Shoib Khan Patan (<a href="mailto:sp05764n@pace.edu">sp05764n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="Link to Abisainath’s photo on GitHub" width="250"><br />
+      <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Abisainath.jpeg" width="250"><br />
       Abisainath Arepalli (<a href="mailto:aa98295n@pace.edu">aa98295n@pace.edu</a>)
     </td>
   </tr>
   <tr>
     <td align="center" valign="center">
-      <img src="Link to Aasritha’s photo on GitHub" width="250"><br />
+      <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Aasritha.jpeg" width="250"><br />
       Aasritha Bhimisetty (<a href="mailto:ab74717n@pace.edu">ab74717n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="Link to Neelkamal’s photo on GitHub" width="250"><br />
+      <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Neelkamal.jpeg" width="250"><br />
       Neelkamal Rana (<a href="mailto:nr37172n@pace.edu">nr37172n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
-      <img src="Link to Dhanush’s photo on GitHub" width="250"><br />
+      <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Dhanush.jpeg" width="250"><br />
       Dhanush Kolapalli (<a href="mailto:dk25992n@pace.edu">dk25992n@pace.edu</a>)
     </td>
   </tr>
