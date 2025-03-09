@@ -1,66 +1,164 @@
+
+# Project Name - Pace University Capstone Project
 # CyberSentinel
 ![logo final](https://github.com/user-attachments/assets/ce534ed2-7cfc-44be-bc0c-4fbeb7dbbacf)
+***
+
+## Project Description
+
+CyberSentinel is an AI-driven cybersecurity solution designed to detect and prevent phishing attacks, fraudulent transactions, and identity theft. The platform offers real-time risk assessment, email security, and intelligent web link verification using machine learning, behavioral analytics, and cloud-based threat intelligence. Unlike traditional security systems that struggle to detect sophisticated cyber threats, CyberSentinel continuously adapts to emerging risks, providing a proactive and user-friendly defense mechanism.
+
+[Project Description as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/Reports/Project%20Description%20Tech%20Titans.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/Reports/Project%20Description%20Tech%20Titans.docx">Download Project Description  as Word Document</a>
+***
+
+## Team Members
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center">
+      <img src="Link to Vaishnavi’s photo on GitHub" width="250"><br />
+      Vaishnavi Dasari (<a href="mailto:vd73531n@pace.edu">vd73531n@pace.edu</a>)
+    </td>
+    <td align="center" valign="center">
+      <img src="Link to Snehitha’s photo on GitHub" width="250"><br />
+      Snehitha Bodiga (<a href="mailto:sb65320n@pace.edu">sb65320n@pace.edu</a>)
+    </td>
+    <td align="center" valign="center">
+      <img src="Link to Shoib’s photo on GitHub" width="250"><br />
+      Shoib Khan Patan (<a href="mailto:sp05764n@pace.edu">sp05764n@pace.edu</a>)
+    </td>
+    <td align="center" valign="center">
+      <img src="Link to Abisainath’s photo on GitHub" width="250"><br />
+      Abisainath Arepalli (<a href="mailto:aa98295n@pace.edu">aa98295n@pace.edu</a>)
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="center">
+      <img src="Link to Aasritha’s photo on GitHub" width="250"><br />
+      Aasritha Bhimisetty (<a href="mailto:ab74717n@pace.edu">ab74717n@pace.edu</a>)
+    </td>
+    <td align="center" valign="center">
+      <img src="Link to Neelkamal’s photo on GitHub" width="250"><br />
+      Neelkamal Rana (<a href="mailto:nr37172n@pace.edu">nr37172n@pace.edu</a>)
+    </td>
+    <td align="center" valign="center">
+      <img src="Link to Dhanush’s photo on GitHub" width="250"><br />
+      Dhanush Kolapalli (<a href="mailto:dk25992n@pace.edu">dk25992n@pace.edu</a>)
+    </td>
+  </tr>
+</table>
+
+***
+
+### Languages and Tools
+<table style="width:100%" border="0" cellspacing="0" cellpadding="10">
+  <tr>
+    <th>Technology</th>
+    <th>Logo</th>
+  </tr>
+  <tr>
+    <td>Frontend: React.js</td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" 
+           title="React.js" alt="React.js" width="120" height="120"/>
+    </td>
+  </tr>
+  <tr>
+    <td>Backend: Flask</td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" 
+           title="Flask" alt="Flask" width="120" height="120"/>
+    </td>
+  </tr>
+  <tr>
+    <td>Database: PostgreSQL</td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" 
+           title="PostgreSQL" alt="PostgreSQL" width="120" height="120"/>
+    </td>
+  </tr>
+  <tr>
+    <td>Hosting: AWS</td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" 
+           title="AWS" alt="AWS" width="120" height="120"/>
+    </td>
+  </tr>
+  <tr>
+    <td>Machine Learning: PyTorch</td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original-wordmark.svg" 
+           title="PyTorch" alt="PyTorch" width="120" height="120"/>
+    </td>
+  </tr>
+  <tr>
+    <td>Machine Learning: OpenCV</td>
+    <td align="center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/OpenCV_Logo_with_text_svg_version.svg" 
+           title="OpenCV" alt="OpenCV" width="120" height="120"/>
+    </td>
+  </tr>
+  <tr>
+    <td>Machine Learning: Scikit-learn</td>
+    <td align="center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" 
+           title="Scikit-learn" alt="Scikit-learn" width="120" height="120"/>
+    </td>
+  </tr>
+</table>
 
 
-
-## Team Email: techtitans1178@gmail.com
-
-##  **Project Description:**  AI-Powered Phishing and Fraud Detection System
-## Overview:
-
-**CyberSentinel** is a state-of-the-art AI-driven cybersecurity platform engineered to deliver real-time protection against phishing attacks, fraudulent transactions, and sophisticated cyber threats. By leveraging cutting-edge machine learning models, behavioral analytics, and cloud-based threat intelligence, CyberSentinel empowers individuals and enterprises to fortify their digital identities and safeguard sensitive data against evolving cyber risks.  
-
-In an era where cyber threats—such as phishing, identity theft, and account hijacking—are escalating at an unprecedented rate, traditional security measures often fall short in detecting and mitigating advanced attack vectors. CyberSentinel transcends conventional security paradigms by employing AI-powered risk assessment, real-time email scrutiny, transactional anomaly detection, and intelligent web link verification. Continuously refining its threat-detection capabilities through adaptive learning, the platform dynamically responds to emerging cyber risks, ensuring a proactive and highly sophisticated defense strategy.  
-
-By seamlessly integrating automation, real-time analytics, and an intuitive user-centric design, CyberSentinel redefines cybersecurity as a robust, intelligent, and autonomous assistant—providing unparalleled digital protection in an increasingly complex and volatile cyber landscape.
-
-![row1final](https://github.com/user-attachments/assets/79a0f91a-22c7-404b-8420-822cc50c129d)
-
-
-![row2 final](https://github.com/user-attachments/assets/389f53e3-ff99-4880-8a3d-8249aa652d90)
-
-
-
-
-
-
-
-
-# Technologies 
  
-## Front-End Technologies 
-
-![FRONTEND TECH](https://github.com/user-attachments/assets/52daa9c4-d83f-4b3e-850e-645a48c2a1cf)
-
-## Back-End Technologies
-![Backendtech](https://github.com/user-attachments/assets/6f913907-b418-437d-9237-d12c15f1f65f)
-
-## Database Technologies
-![Database Tech](https://github.com/user-attachments/assets/a9f2aa26-4847-448c-b493-1048976748ab)
+***
 
 
+## CS691 - Spring 2025 Deliverables
 
 
-# CS691 - Spring 2025 Deliverables
-## Sprint Presentations
-### Sprint 0
-0.1 
-[cybersentinel  [cybersentinel (3).pptx](https://github.com/user-attachments/files/18793587/cybersentinel.3.pptx)
+### Presentations (Sprint Reviews)
+1. [Watch Deliverable 0 Presentation Video]() 
+<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+
+2. [Watch Deliverable 1 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 1 Presentation Video</a>
+<br />2a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />2b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Demo 1]()
+<br />2d. [Codebase Sprint 1]()
 
 
 
-0.2
-[cybersentinel [cybersentinel.pdf](https://github.com/user-attachments/files/18793590/cybersentinel.pdf)
+### Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 1 Completed Tasks]() | [Sprint 2 Burndown Chart] ()
+
+### Team Working Agreement
+
+[Team Working Agreement as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/Reports/TEAM__AGREEMENT.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/Reports/TEAM__AGREEMENT.docx">Download Team Working Agreement as Word Document</a>
 
 
-0.3[youtube link-Cybersentinel](https://www.youtube.com/watch?v=0idCWvPXjcs)   ||   downloadable mp4 file https://github.com/user-attachments/assets/864da98a-cf6f-4613-bf00-2a52f4c14838
+***
+
+### Architecture Diagram
+
+[Conceptual Architecture Diagram]()| [Sequence Diagram]()
+
+***
 
 
+## Additional Project Artifacts
+
+### Product Personas
+[Persona 1]()
+<br/>
+[Persona 2]()
+<br/> 
+[Persona 3]()
 
 
+### User Stories
 
+[View User Stories & Acceptance Criteria Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories & Acceptance Criteria as Excel Workbook</a>
 
-## Team Agreement    [TEAM__AGREEMENT.docx](https://github.com/user-attachments/files/18792375/TEAM__AGREEMENT.docx)
-
-
-
+### Application Test Cases
+[View Test Cases Sprint 1 PDF]() | <a id="raw-url" href="">Download Test Cases Sprint 1 as Excel Workbook</a>
