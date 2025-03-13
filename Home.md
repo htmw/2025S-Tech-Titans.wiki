@@ -133,7 +133,7 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
 
 2. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=Qoz99pLwrxg) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/sprint%201.mp4">Download Deliverable 1 Presentation Video</a>
 <br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%201.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%201.xlsx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=BZhLueVsEVQ&feature=youtu.be) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/demo%201.mp4">Download Demo 1 Video</a>
 <br />2d. [Frontend Sprint 1](https://github.com/htmw/2025S-Tech-Titans/tree/main/cybersentinel) | [Machine Learning Sprint 1](https://github.com/htmw/2025S-Tech-Titans/tree/main/machinelearning)
 
