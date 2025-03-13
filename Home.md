@@ -127,14 +127,14 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
 ## CS691 - Spring 2025 Deliverables
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video](https://youtu.be/0idCWvPXjcs?si=0pZU_6AR6WIGu5vp) | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
-<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 0 Presentation Video](https://youtu.be/0idCWvPXjcs?si=0pZU_6AR6WIGu5vp) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/sprint%200.mp4">Download Deliverable 0 Presentation Video</a>
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/cybersentinel%20(2).pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/cybersentinel.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=Qoz99pLwrxg) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/sprint%201.mp4">Download Deliverable 1 Presentation Video</a>
 <br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%201.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%201.xlsx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 1]() | <a id="raw-url" href="">Download Demo 1 Video</a>
+<br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=BZhLueVsEVQ&feature=youtu.be) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/demo%201.mp4">Download Demo 1 Video</a>
 <br />2d. [Frontend Sprint 1](https://github.com/htmw/2025S-Tech-Titans/tree/main/cybersentinel) | [Machine Learning Sprint 1](https://github.com/htmw/2025S-Tech-Titans/tree/main/machinelearning)
 
 ### Retrospective (Sprint Reviews)
