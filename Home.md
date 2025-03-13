@@ -132,16 +132,17 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
 <br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 1 Presentation Video</a>
-<br />2a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />2b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%201.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%201.xlsx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Demo 1]() | <a id="raw-url" href="">Download Demo 1 Video</a>
-<br />2d. [Codebase Sprint 1]()
+<br />2d. [Frontend Sprint 1]() | [Machine Learning Sprint 1]()
 
-
+### Retrospective (Sprint Reviews)
+1. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=AVazMYItnDA) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/retrospective%201.mp4">Download Deliverable 1 Retrospective Video</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Completed Tasks]() | [Sprint 1 Burndown Chart]()
+1. [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Stories%20Completed%201.xlsx) | [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-Tech-Titans/blob/main/diagrams/burndown%20chart%201.png)
 
 ### Team Working Agreement
 
@@ -152,7 +153,8 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
 
 ### Architecture Diagram
 
-[Conceptual Architecture Diagram]()| [Sequence Diagram]()
+- [Conceptual Architecture Diagram](https://github.com/htmw/2025S-Tech-Titans/blob/main/diagrams/aaa.png)
+- [Sequence Diagram](https://github.com/htmw/2025S-Tech-Titans/blob/main/diagrams/sd%20tt.png)
 
 ***
 
@@ -160,16 +162,16 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/htmw/2025S-Tech-Titans/blob/main/persona/alex.png)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/htmw/2025S-Tech-Titans/blob/main/persona/david.png)
 <br/> 
-[Persona 3]()
+[Persona 3](https://github.com/htmw/2025S-Tech-Titans/blob/main/persona/maria.png)
 
 
 ### User Stories
 
-[View User Stories & Acceptance Criteria Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories & Acceptance Criteria as Excel Workbook</a>
+[View User Stories & Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/User%20Stories.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/User%20Stories.xlsx">Download User Stories & Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases Sprint 1 PDF]() | <a id="raw-url" href="">Download Test Cases Sprint 1 as Excel Workbook</a>
+[View Test Cases Sprint 1 PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Test%20Cases%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Test%20Cases%201.xlsx">Download Test Cases Sprint 1 as Excel Workbook</a>
