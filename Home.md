@@ -17,33 +17,47 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
   <tr>
     <td align="center" valign="center">
       <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Vaishnavi.jpeg" width="250"><br />
-      Vaishnavi Dasari (<a href="mailto:vd73531n@pace.edu">vd73531n@pace.edu</a>)
+      <strong>Vaishnavi Dasari</strong> <br />
+      Machine Learning Engineer <br />
+      (<a href="mailto:vd73531n@pace.edu">vd73531n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
       <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Snehitha.jpeg" width="250"><br />
-      Snehitha Bodiga (<a href="mailto:sb65320n@pace.edu">sb65320n@pace.edu</a>)
+      <strong>Snehitha Bodiga</strong> <br />
+      Full Stack Developer <br />
+      (<a href="mailto:sb65320n@pace.edu">sb65320n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
       <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Shoaib.jpeg" width="250"><br />
-      Shoib Khan Patan (<a href="mailto:sp05764n@pace.edu">sp05764n@pace.edu</a>)
+      <strong>Shoaib Khan Patan</strong> <br />
+      Backend Developer <br />
+      (<a href="mailto:sp05764n@pace.edu">sp05764n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
       <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Abisainath.jpeg" width="250"><br />
-      Abisainath Arepalli (<a href="mailto:aa98295n@pace.edu">aa98295n@pace.edu</a>)
+      <strong>Abisainath Arepalli</strong> <br />
+      Backend Developer <br />
+      (<a href="mailto:aa98295n@pace.edu">aa98295n@pace.edu</a>)
     </td>
   </tr>
   <tr>
     <td align="center" valign="center">
       <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Aasritha.jpeg" width="250"><br />
-      Aasritha Bhimisetty (<a href="mailto:ab74717n@pace.edu">ab74717n@pace.edu</a>)
+      <strong>Aasritha Bhimisetty</strong> <br />
+      Frontend Developer <br />
+      (<a href="mailto:ab74717n@pace.edu">ab74717n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
       <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Neelkamal.jpeg" width="250"><br />
-      Neelkamal Rana (<a href="mailto:nr37172n@pace.edu">nr37172n@pace.edu</a>)
+      <strong>Neelkamal Rana</strong> <br />
+      Full Stack Developer <br />
+      (<a href="mailto:nr37172n@pace.edu">nr37172n@pace.edu</a>)
     </td>
     <td align="center" valign="center">
       <img src="https://raw.githubusercontent.com/htmw/2025S-Tech-Titans/main/images/Dhanush.jpeg" width="250"><br />
-      Dhanush Kolapalli (<a href="mailto:dk25992n@pace.edu">dk25992n@pace.edu</a>)
+      <strong>Dhanush Kolapalli</strong> <br />
+      Machine Learning Engineer <br />
+      (<a href="mailto:dk25992n@pace.edu">dk25992n@pace.edu</a>)
     </td>
   </tr>
 </table>
@@ -107,30 +121,27 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
   </tr>
 </table>
 
-
- 
 ***
 
 
 ## CS691 - Spring 2025 Deliverables
 
-
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video]() 
+1. [Watch Deliverable 0 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 0 Presentation Video</a>
 <br />1a. [View Deliverable 0 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 1 Presentation Video]() | <a id="raw-url" href="">Download Deliverable 1 Presentation Video</a>
 <br />2a. [View Deliverable 1 Presentation Slides as PDF]()
 <br />2b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Demo 1]()
+<br />2c. [Watch Demo 1]() | <a id="raw-url" href="">Download Demo 1 Video</a>
 <br />2d. [Codebase Sprint 1]()
 
 
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Completed Tasks]() | [Sprint 2 Burndown Chart]()
+1. [Sprint 1 Completed Tasks]() | [Sprint 1 Burndown Chart]()
 
 ### Team Working Agreement
 
