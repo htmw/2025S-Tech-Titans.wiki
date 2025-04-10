@@ -137,16 +137,19 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
 <br />2c. [Watch Demo 1](https://www.youtube.com/watch?v=BZhLueVsEVQ&feature=youtu.be) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/demo%201.mp4">Download Demo 1 Video</a>
 <br />2d. [Frontend Sprint 1](https://github.com/htmw/2025S-Tech-Titans/tree/main/cybersentinel) | [Machine Learning Sprint 1](https://github.com/htmw/2025S-Tech-Titans/tree/main/machinelearning)
 
-3. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=Qoz99pLwrxg) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/sprint%201.mp4">Download Deliverable 2 Presentation Video</a>
+3. [Watch Deliverable 2 Presentation Video](https://youtu.be/st-22dD6f5o?si=vc0lWEkvlff93Y9q) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/sprint%201.mp4">Download Deliverable 2 Presentation Video</a>
 <br />3a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%201.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%201.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />3c. [Watch Demo 2](https://www.youtube.com/watch?v=BZhLueVsEVQ&feature=youtu.be) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/demo%201.mp4">Download Demo 1 Video</a>
+<br />3c. [Watch Demo 2](https://youtu.be/bxBSjYd_oXc?si=h9H5wvK9Hi5e1ufE) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/demo%201.mp4">Download Demo 1 Video</a>
 <br />3d. [Frontend Sprint 2](https://github.com/htmw/2025S-Tech-Titans/tree/main/cybersentinel) | [Machine Learning Sprint 2](https://github.com/htmw/2025S-Tech-Titans/tree/main/machinelearning)
 
 ### Retrospective (Sprint Reviews)
 1. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=AVazMYItnDA) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/retrospective%201.mp4">Download Deliverable 1 Retrospective Video</a>
 
-2. [Watch Deliverable 2 Retrospective Video](https://www.youtube.com/watch?v=AVazMYItnDA) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/retrospective%201.mp4">Download Deliverable 2 Retrospective Video</a>
+2. [Watch Deliverable 2 Retrospective Video](https://youtu.be/bxBSjYd_oXc?si=h9H5wvK9Hi5e1ufE) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/retrospective%201.mp4">Download Deliverable 2 Retrospective Video</a>
+
+### Sprint Planning
+1. [Watch Sprint Planning 2 Video](https://youtu.be/O4IviK3TdeU?si=ANi3YJMsUFvhp9CK) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/retrospective%201.mp4">Download Sprint Planning 2 Video</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 
