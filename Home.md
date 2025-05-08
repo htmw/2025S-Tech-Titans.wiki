@@ -121,6 +121,24 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
   </tr>
 </table>
 
+## Demo
+[Watch Final Demo Video](https://www.youtube.com/watch?v=4an2yTBls_s) | [Download Final Demo Video](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/demp%20sprint%203.mp4)
+
+Manual
+### User Manual
+
+[View User Manual (PDF)](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/CyberSentinel%20User%20Manual.pdf) | [Download User Manual (DOCX)](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/CyberSentinel%20User%20Manual.docx)
+
+### Deployment Manual
+
+[View Deployment Manual (PDF)](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/CyberSentinel%20Deployment%20Manual.pdf) | [Download Deployment Manual (DOCX)](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/CyberSentinel%20Deployment%20Manual.docx)
+
+### Technical Paper
+[View Technical Paper (PDF)](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Techincal%20Paper.pdf) | [Download Technical Paper (DOCX)](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Techincal%20Paper.docx)
+
+### API Documentation
+[View API Documentation](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/CyberSentinel%20API%20Manual.pdf) | [Download API Documentation](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/CyberSentinel%20API%20Manual.docx)
+
 ***
 
 
@@ -143,19 +161,33 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
 <br />3c. [Watch Demo 2](https://youtu.be/U5TPHaSZzqM?si=PKDipx39I7bDoskZ) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/demo%202.mp4">Download Demo 1 Video</a>
 <br />3d. [Frontend Sprint 2](https://github.com/htmw/2025S-Tech-Titans/tree/main/cybersentinel) | [Machine Learning Sprint 2](https://github.com/htmw/2025S-Tech-Titans/tree/main/machinelearning)
 
+4. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=98C71CqKT0o) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/spring%203%20presentation.mp4">Download Deliverable 3 Presentation Video</a>
+<br />4a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%203.pdf)
+<br />4b. <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />4c. [Watch Demo 3](https://www.youtube.com/watch?v=4an2yTBls_s) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/demp%20sprint%203.mp4">Download Demo 3 Video</a>
+<br />4d. [Frontend Sprint 3](https://github.com/htmw/2025S-Tech-Titans/tree/main/cybersentinel) | [Machine Learning Sprint 3](https://github.com/htmw/2025S-Tech-Titans/tree/main/machinelearning)
+
+
 ### Retrospective (Sprint Reviews)
 1. [Watch Deliverable 1 Retrospective Video](https://www.youtube.com/watch?v=AVazMYItnDA) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/retrospective%201.mp4">Download Deliverable 1 Retrospective Video</a>
 
 2. [Watch Deliverable 2 Retrospective Video](https://youtu.be/bxBSjYd_oXc?si=h9H5wvK9Hi5e1ufE) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/retrospective%202.mp4">Download Deliverable 2 Retrospective Video</a>
 
+3. [Watch Deliverable 3 Retrospective Video](https://www.youtube.com/watch?v=j4BATE5ZO-I&t) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/retrospective%203.mp4">Download Deliverable 3 Retrospective Video</a>
+
+
 ### Sprint Planning
 1. [Watch Sprint Planning 2 Video](https://youtu.be/O4IviK3TdeU?si=ANi3YJMsUFvhp9CK) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/sprint%20planning%202.mp4">Download Sprint Planning 2 Video</a>
+
+2. [Watch Sprint Planning 3 Video](https://youtu.be/Zk3RhF9P2r0) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Videos/planning%20sprint%203.mp4">Download Sprint Planning 3 Video</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Stories%20Completed%201.xlsx) | [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-Tech-Titans/blob/main/diagrams/burndown%20chart%201.png)
 
 2. [Sprint 2 Completed Tasks](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%202%20Completed.xlsx) | [Sprint 2 Burndown Chart](https://github.com/htmw/2025S-Tech-Titans/blob/main/diagrams/burndown%20chart%202.png)
+
+3. [Sprint 3 Completed Tasks](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Sprint%203%20Completed.xlsx) | [Sprint 3 Burndown Chart](https://github.com/htmw/2025S-Tech-Titans/blob/main/images/sprint%203%20burndown.png)
 
 
 ### Team Working Agreement
@@ -192,4 +224,4 @@ CyberSentinel is an AI-driven cybersecurity solution designed to detect and prev
 
 [View Test Cases Sprint 2 PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Test%20Cases%20Sprint%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Test%20Cases%20Sprint%202.xlsx">Download Test Cases Sprint 2 as Excel Workbook</a>
 
-[View Test Cases Sprint 3 PDF]() | <a id="raw-url" href="">Download Test Cases Sprint 3 as Excel Workbook</a>
+[View Test Cases Sprint 3 PDF](https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Test%20Case%20Sprint%203.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Tech-Titans/blob/main/documents/Test%20Case%20Sprint%203.xlsx">Download Test Cases Sprint 3 as Excel Workbook</a>
